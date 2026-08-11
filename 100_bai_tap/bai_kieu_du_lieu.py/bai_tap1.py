@@ -1,0 +1,7 @@
+x = input("Nhap so x: ")
+y = input("Nhap so Y: ")
+z = input("Nhap so z: ")
+x = int(x)
+y = int(y)
+z = int(z)
+print(f"{x+y+z} tong")

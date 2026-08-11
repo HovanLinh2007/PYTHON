@@ -1,0 +1,8 @@
+a = float(input("Nhap so: "))
+b = float(input("Nhap so: "))
+print(f"{a}+{b} ={a+b} ")
+print(f"{a}-{b} ={a-b} ")
+print(f"{a}*{b} ={a*b} ")
+print(f"{a}/{b} ={a/b} ")
+print(f"{a}//{b} ={a//b} ")
+print(f"{a}%{b} ={a%b} ")

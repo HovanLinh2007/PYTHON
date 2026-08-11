@@ -1,0 +1,8 @@
+a = float(input("Nhap so: "))
+b = float(input("Nhap so: "))
+print(f"Tong {a}+{b} ={a+b} ")
+print(f"Hieu {a}-{b} ={a-b} ")
+print(f"Thuong {a}*{b} ={a*b} ")
+print(f" Tich {a}/{b} ={a/b} ")
+print(f"{a}//{b} ={a//b} ")
+print(f"{a}%{b} ={a%b} ")

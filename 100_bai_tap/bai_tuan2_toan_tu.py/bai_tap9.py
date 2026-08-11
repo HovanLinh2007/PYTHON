@@ -1,0 +1,5 @@
+ten_san_pham = input("Nhap ten san pham: ")
+gia_san_pham = float(input("Nhap gia san pham: "))
+thue_san_pham = float(input("nhap thue san pham: "))
+gia_sau_thue = gia_san_pham + (gia_san_pham*thue_san_pham/100)
+print(f"Gia {ten_san_pham}:{gia_sau_thue}")
